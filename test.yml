@@ -1,5 +1,14 @@
 ---
-- name: Testing andrewrothtein.prometheus
+- name: Testing andrewrothstein.prometheus
   hosts: all
-  roles:
-    - role: '{{ playbook_dir }}'
+  tasks:
+    - name: Installing andrewrothstein.prometheus
+      ansible.builtin.include_role:
+        name: '{{ playbook_dir }}'
+    - name: Executing 'prometheus --version'
+      ansible.builtin.command: /usr/local/bin/prometheus --version
+      changed_when: false
+      register: prometheus_test_output
+    - name: Output from 'prometheus --version'
+      ansible.builtin.debug:
+        msg: '{{ prometheus_test_output.stdout }}'
