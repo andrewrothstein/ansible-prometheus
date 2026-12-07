@@ -1,6 +1,6 @@
 andrewrothstein.prometheus
 =========
-[![Build Status](https://travis-ci.org/andrewrothstein/ansible-prometheus.svg?branch=master)](https://travis-ci.org/andrewrothstein/ansible-prometheus)
+[![Build Status](https://github.com/andrewrothstein/ansible-prometheus/actions/workflows/build.yml/badge.svg)](https://github.com/andrewrothstein/ansible-prometheus/actions/workflows/build.yml)
 
 Installs [Prometheus](https://prometheus.io).
 
